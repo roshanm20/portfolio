@@ -180,6 +180,7 @@ export const RESEARCH_EXPERIENCE: Experience[] = [
     period: "Jun 2024 – Aug 2024",
     type: "research",
     advisors: "Dr. Emma Tolley",
+    link: "/EPFL_Research_Report.pdf",
     skills: ["Python", "PyTorch", "U-Net", "WSClean"],
     description: [
       "Built a U-Net pipeline to deconvolve simulated LOFAR radio images, end to end and fully automated.",

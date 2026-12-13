@@ -1,5 +1,5 @@
 import React from 'react';
-import { MapPin } from 'lucide-react';
+import { ArrowUpRight, MapPin } from 'lucide-react';
 import { Experience } from '../types';
 
 const ResearchCard: React.FC<{ data: Experience }> = ({ data }) => {
@@ -37,11 +37,22 @@ const ResearchCard: React.FC<{ data: Experience }> = ({ data }) => {
         </ul>
       )}
 
-      <div className="mt-6 flex items-center border-t border-line pt-5">
+      <div className="mt-6 flex flex-wrap items-center justify-between gap-x-4 gap-y-2 border-t border-line pt-5">
         <span className="flex items-center gap-1.5 text-[0.8125rem] font-medium text-subtle">
           <MapPin size={13} aria-hidden="true" />
           {data.location}
         </span>
+        {data.link && (
+          <a
+            href={data.link}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex min-h-6 items-center gap-1.5 text-[0.875rem] font-semibold text-navy underline-offset-4 hover:underline focus-visible:underline"
+          >
+            Read EPFL report (PDF)
+            <ArrowUpRight size={15} aria-hidden="true" />
+          </a>
+        )}
       </div>
     </div>
   );
